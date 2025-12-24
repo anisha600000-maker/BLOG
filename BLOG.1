@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Blog | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">My<span>Blog</span></h1>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#" class="btn-subscribe">Subscribe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="featured">
+            <div class="featured-img"></div>
+            <div class="featured-content">
+                <span class="category">Technology</span>
+                <h2>The Future of Web Development in 2025</h2>
+                <p>Exploring how AI and edge computing are changing the way we build the web...</p>
+                <a href="#" class="read-more">Read Full Article</a>
+            </div>
+        </section>
+
+        <section class="blog-grid">
+            <article class="post-card">
+                <div class="post-image"></div>
+                <div class="post-info">
+                    <h3>Mastering CSS Grid</h3>
+                    <p>Learn how to create complex layouts easily with modern CSS tools.</p>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-image"></div>
+                <div class="post-info">
+                    <h3>JavaScript Tips</h3>
+                    <p>10 shorthand tricks every developer should know for cleaner code.</p>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-image"></div>
+                <div class="post-info">
+                    <h3>UI/UX Design</h3>
+                    <p>Why user experience is the most important part of your application.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MyBlog. Built with ❤️ for developers.</p>
+    </footer>
+</body>
+</html>
+2. The Styling (style.css)
+Save this code as style.css in the same folder.
+
+CSS
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body { background-color: #f4f7f6; color: #333; }
+.container { max-width: 1100px; margin: auto; padding: 20px; }
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo span { color: #ff4757; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { text-decoration: none; color: #333; font-weight: 500; }
+.btn-subscribe { background: #ff4757; color: #fff !important; padding: 8px 15px; border-radius: 5px; }
+
+/* Featured Post */
+.featured {
+    display: flex;
+    background: #fff;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.featured-img { flex: 1; background: #ddd; min-height: 300px; }
+.featured-content { flex: 1; padding: 40px; }
+.category { color: #ff4757; text-transform: uppercase; font-size: 12px; font-weight: bold; }
+.read-more { display: inline-block; margin-top: 20px; color: #ff4757; font-weight: bold; text-decoration: none; }
+
+/* Blog Grid */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.post-card { background: #fff; border-radius: 10px; overflow: hidden; transition: transform 0.3s; }
+.post-card:hover { transform: translateY(-5px); }
+.post-image { height: 200px; background: #eee; }
+.post-info { padding: 20px; }
+
+footer { text-align: center; padding: 40px; color: #777; font-size: 14px; }
